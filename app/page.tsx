@@ -69,7 +69,7 @@ const packages = [
     featured: true,
   },
   {
-    name: "Monthly Support",
+    name: "Monthly Support & Maitenance",
     price: "$399 / £299",
     description: "For monthly cleaning, support, updating, and following up.",
     items: ["Multi-step workflows", "Issues fix", "System update", "Priority support"],
