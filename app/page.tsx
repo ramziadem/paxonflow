@@ -1,126 +1,126 @@
 import ContactForm from "@/components/contact-form";
 import TestimonialCarousel from "@/components/testimonial-carousel";
 import ZohoCalendar from "@/components/zoho-calendar";
-import Logo from "@/app/Logo.png"
+import Logo from "@/app/Logo.png";
 import Image from "next/image";
-import Script from 'next/script'
+import Script from "next/script";
 
 const navItems = [
   { label: "About", href: "#about" },
   { label: "Services", href: "#services" },
   { label: "Packages", href: "#packages" },
   { label: "Portfolio", href: "#portfolio" },
-  { label: "Testimonials", href: "#testimonials" },
+  { label: "How we work", href: "#testimonials" },
   { label: "Schedule", href: "#schedule" },
   { label: "Contact", href: "#contact" },
 ];
- 
+
 const services = [
   {
-    title: "Workflow Audit",
+    title: "Market research & opportunity mapping",
     description:
-      "Map the full client journey, find leaks, remove repeat manual tasks, and build a clear plan for automation.",
+      "Understand your target markets, customer segments, competitors, and routes to growth before committing time and budget.",
   },
   {
-    title: "Client Onboarding System",
+    title: "Lead generation & qualification",
     description:
-      "Turn inbound leads into booked consultations, signed agreements, and organized client records automatically.",
+      "Identify relevant prospects, qualify them against your goals, and build an organized outreach pipeline for your team.",
   },
   {
-    title: "CRM + Pipeline Setup",
+    title: "Sales representation",
     description:
-      "Build one source of truth for leads, tasks, renewals, handoffs, and follow-ups so nothing gets lost.",
+      "Extend your commercial reach with structured prospecting, relationship development, follow-up, and clear reporting.",
   },
   {
-    title: "Sales + Proposal Automations",
+    title: "Partner and distributor research",
     description:
-      "Automate quotes, reminders, invoices, and follow-up sequences so your team closes faster with less friction.",
+      "Find and assess potential channel partners, distributors, suppliers, and strategic collaborators in your chosen markets.",
   },
   {
-    title: "Reporting Dashboard",
+    title: "Go-to-market support",
     description:
-      "Surface the numbers that matter in a dashboard that makes cash flow, lead flow, and team load easy to see.",
+      "Shape your market-entry approach, refine your value proposition, and create practical plans for reaching the right buyers.",
   },
   {
-    title: "Fractional Automation Support",
+    title: "Pipeline and outreach operations",
     description:
-      "Ongoing optimization, new workflow builds, and monthly support to keep your systems sharp as you grow.",
+      "Improve prospect lists, CRM organization, outreach workflows, and handoffs so opportunities are easier to track and act on.",
   },
 ];
 
 const packages = [
   {
-    name: "Lite Starter",
+    name: "Market Clarity",
     price: "$269 / £199",
-    description: "Best for discovering and solo entrepreneurs.",
-    items: ["Workflow audit", "Workflow Planning and explaining", "1-week full support"],
+    description: "A focused first step for founders exploring a new market or customer segment.",
+    items: ["Discovery and goals session", "Initial market opportunity review", "Prioritized next-step plan"],
   },
   {
-    name: "Starter Sprint",
+    name: "Outbound Starter",
     price: "$799 / £600",
-    description: "Best for solo operators or small teams that need a fast clarity reset.",
-    items: ["Workflow audit", "One core automation", "CRM cleanup", "1-week handoff"],
+    description: "For small teams that need a clearer target list and a practical outreach foundation.",
+    items: ["Ideal-customer profile review", "Prospect research and shortlist", "Outreach messaging and handoff"],
   },
   {
-    name: "Growth Engine",
+    name: "Market Expansion Sprint",
     price: "$3,399 / £2,499",
-    description: "Ideal for agencies and small businesses ready to reduce subscription waste.",
-    items: ["Client onboarding", "Lead nurture sequence", "Dashboard setup", "Training session"],
+    description: "A structured research and business-development sprint for a new market or growth initiative.",
+    items: ["Market and competitor research", "Lead or partner opportunity mapping", "Outreach and pipeline plan", "Findings and recommendations"],
     featured: true,
   },
   {
-    name: "Monthly Support & Maitenance",
+    name: "Ongoing Growth Support",
     price: "$399 / £299",
-    description: "For monthly cleaning, support, updating, and following up.",
-    items: ["Multi-step workflows", "Issues fix", "System update", "Priority support"],
+    description: "Continuing research and business-development support as your priorities evolve.",
+    items: ["Monthly prospect or partner research", "Pipeline follow-up support", "Progress summary and next steps"],
   },
 ];
 
 const caseStudies = [
   {
-    title: "Insurance lead-to-policy engine",
+    title: "Entering a new market",
     summary:
-      "Rebuilt the intake and follow-up flow so prospects moved from enquiry to consultation without manual chasing.",
-    metric: "38% more booked calls",
+      "A research-led engagement can map target segments, local competitors, and potential routes to market before a launch decision.",
+    metric: "Market opportunity map",
   },
   {
-    title: "SMB operations cleanup",
+    title: "Building a qualified sales pipeline",
     summary:
-      "Consolidated scattered tools into one workflow, removing duplicate tasks across sales, onboarding, and invoicing.",
-    metric: "11 hours saved weekly",
+      "Define the right buyer profile, research relevant organizations, and give the sales team a prioritized list and outreach plan.",
+    metric: "Qualified prospect shortlist",
   },
   {
-    title: "Client retention dashboard",
+    title: "Finding strategic partners",
     summary:
-      "Created a visibility layer for renewals, follow-ups, and dormant accounts to stop revenue slipping away.",
-    metric: "22% uplift in renewals",
+      "Identify and assess potential distributors, channel partners, and collaborators against agreed commercial criteria.",
+    metric: "Partner landscape review",
   },
 ];
 
-const brands = ["HubSpot", "Notion", "Airtable", "Zapier", "Slack", "Google Workspace", "LinkedIn", "Google", "Facebook"];
+const platforms = ["LinkedIn", "HubSpot", "Salesforce", "Apollo", "Crunchbase", "Google Workspace", "Airtable", "Notion", "Pipedrive"];
 
 const promotions = [
   {
-    title: "Founder's Audit Credit",
+    title: "Market-entry discovery",
     description:
-      "Book a paid automation build and receive a bonus workflow audit for your next department at no extra cost.",
+      "Start with a focused conversation about your target customers, market questions, and what evidence you need to move forward.",
   },
   {
-    title: "First Client Momentum Offer",
+    title: "Focused outreach sprint",
     description:
-      "Launch with a discounted sprint if you are a new agency or local business ready to get live quickly.",
+      "Test a defined prospect segment with a research-backed list, tailored messaging, and a clear process for capturing responses.",
   },
   {
-    title: "Referral Suggestion Bonus",
+    title: "Partner landscape review",
     description:
-      "Bring in another business owner and unlock support hours or dashboard enhancements for your own stack.",
+      "Explore potential distributors and strategic partners with a shortlist based on your requirements and target geography.",
   },
 ];
 
 const stats = [
-  { value: "01", label: "workflow maps that remove tool chaos" },
-  { value: "02", label: "systems that save money, time, and headcount" },
-  { value: "03", label: "clear onboarding paths from lead to loyal client" },
+  { value: "01", label: "research to clarify where the opportunity is" },
+  { value: "02", label: "targeted outreach to reach relevant decision-makers" },
+  { value: "03", label: "partner discovery to build stronger market access" },
 ];
 
 export default function Home() {
@@ -131,23 +131,23 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'ProfessionalService',
-            name: 'PaxonFlow',
-            url: 'https://paxonflow.dev',
-            logo: 'https://paxonflow.dev/logo.svg',
+            "@context": "https://schema.org",
+            "@type": "ProfessionalService",
+            name: "PaxonFlow",
+            url: "https://paxonflow.dev",
+            logo: "https://paxonflow.dev/logo.svg",
             description:
-              'Workflow automation for insurance agencies and small businesses. Lead capture, onboarding, CRM, and retention systems.',
-            areaServed: ['United States', 'United Kingdom', 'Australia'],
-            serviceType: 'Business Process Automation',
-            email: 'contact@paxonflow.dev',
-            priceRange: '€€',
-            knowsAbout: [
-              'n8n automation',
-              'insurance workflow automation',
-              'lead capture systems',
-              'CRM automation',
+              "International sales representation, lead generation, partner research, and market research for companies looking to grow.",
+            areaServed: "Worldwide",
+            serviceType: [
+              "Sales representation",
+              "Lead generation",
+              "Market research",
+              "Partner research",
+              "Go-to-market support",
             ],
+            email: "contact@paxonflow.dev",
+            priceRange: "€€",
           }),
         }}
       />
@@ -155,93 +155,60 @@ export default function Home() {
         <div className="pointer-events-none absolute inset-0 grid-pattern opacity-25" />
         <div className="pointer-events-none absolute left-[-8rem] top-20 h-72 w-72 rounded-full bg-cyan-400/20 floating-orb" />
         <div className="pointer-events-none absolute right-[-6rem] top-64 h-80 w-80 rounded-full bg-amber-300/15 floating-orb" />
-  
+
         <header className="sticky top-0 z-50 border-b border-white/8 bg-slate-950/65 backdrop-blur-xl">
           <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
             <a href="#top" className="flex items-center gap-3">
-              <Image src={Logo} alt="Paxonflow Logo" className="flex h-11 w-11 items-center justify-center rounded-2xl ring-1 ring-amber-300/25" />
-              <span className="text-display text-lg font-semibold tracking-[0.24em] text-white">
-                PAXONFLOW
-              </span>
+              <Image src={Logo} alt="PaxonFlow logo" className="flex h-11 w-11 items-center justify-center rounded-2xl ring-1 ring-amber-300/25" />
+              <span className="text-display text-lg font-semibold tracking-[0.24em] text-white">PAXONFLOW</span>
             </a>
-  
+
             <nav className="hidden items-center gap-2 lg:flex">
               {navItems.map((item) => (
-                <a
-                  key={item.label}
-                  href={item.href}
-                  className="rounded-full px-4 py-2 text-sm text-slate-300 transition hover:bg-white/8 hover:text-white"
-                >
+                <a key={item.label} href={item.href} className="rounded-full px-4 py-2 text-sm text-slate-300 transition hover:bg-white/8 hover:text-white">
                   {item.label}
                 </a>
               ))}
-              <a
-                href="#schedule"
-                className="ml-3 rounded-full bg-amber-300 px-5 py-2.5 text-sm font-semibold text-slate-950 transition hover:bg-amber-200"
-              >
-                Make a schedule
+              <a href="#schedule" className="ml-3 rounded-full bg-amber-300 px-5 py-2.5 text-sm font-semibold text-slate-950 transition hover:bg-amber-200">
+                Book a call
               </a>
             </nav>
-  
+
             <details className="group relative lg:hidden">
-              <summary className="list-none rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-white outline-none transition hover:bg-white/10">
-                Menu
-              </summary>
+              <summary className="list-none rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-white outline-none transition hover:bg-white/10">Menu</summary>
               <div className="absolute right-0 mt-3 w-72 rounded-3xl border border-white/10 bg-slate-950/95 p-3 shadow-2xl shadow-black/40 backdrop-blur-xl">
                 <div className="flex flex-col gap-1">
                   {navItems.map((item) => (
-                    <a
-                      key={item.label}
-                      href={item.href}
-                      className="rounded-2xl px-4 py-3 text-sm text-slate-200 transition hover:bg-white/6 hover:text-white"
-                    >
+                    <a key={item.label} href={item.href} className="rounded-2xl px-4 py-3 text-sm text-slate-200 transition hover:bg-white/6 hover:text-white">
                       {item.label}
                     </a>
                   ))}
-                  <a
-                    href="#schedule"
-                    className="mt-2 rounded-2xl bg-amber-300 px-4 py-3 text-center text-sm font-semibold text-slate-950"
-                  >
-                    Make a schedule
-                  </a>
+                  <a href="#schedule" className="mt-2 rounded-2xl bg-amber-300 px-4 py-3 text-center text-sm font-semibold text-slate-950">Book a call</a>
                 </div>
               </div>
             </details>
           </div>
         </header>
-  
+
         <section id="top" className="mx-auto max-w-7xl px-4 pb-16 pt-10 sm:px-6 lg:px-8 lg:pb-24 lg:pt-16">
           <div className="grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
             <div className="space-y-8">
               <div className="inline-flex items-center gap-2 rounded-full border border-cyan-300/20 bg-cyan-300/8 px-4 py-2 text-sm text-cyan-100">
                 <span className="h-2 w-2 rounded-full bg-cyan-300" />
-                Workflow automation for insurance firms and small businesses
+                International business development and market growth
               </div>
-  
               <div className="space-y-5">
                 <h1 className="max-w-3xl text-display text-5xl font-semibold leading-[0.95] tracking-tight text-white sm:text-6xl lg:text-7xl">
-                  Stop losing money to tool sprawl. Build one system that runs the business.
+                  Find the right clients, partners, and opportunities to grow.
                 </h1>
                 <p className="max-w-2xl text-lg leading-8 text-slate-300 sm:text-xl">
-                  PaxonFlow helps insurance teams and small businesses design a full workflow engine that captures leads, automates onboarding, reduces subscription waste, and keeps every client touchpoint moving without manual chaos.
+                  PaxonFlow helps companies explore markets, identify qualified prospects and partners, and build a more focused path to international growth.
                 </p>
               </div>
-  
               <div className="flex flex-col gap-4 sm:flex-row">
-                <a
-                  href="#schedule"
-                  className="inline-flex items-center justify-center rounded-full bg-amber-300 px-6 py-3.5 font-semibold text-slate-950 transition hover:bg-amber-200"
-                >
-                  Book a strategy call
-                </a>
-                <a
-                  href="#services"
-                  className="inline-flex items-center justify-center rounded-full border border-white/12 bg-white/5 px-6 py-3.5 font-semibold text-white transition hover:bg-white/10"
-                >
-                  See the systems
-                </a>
+                <a href="#schedule" className="inline-flex items-center justify-center rounded-full bg-amber-300 px-6 py-3.5 font-semibold text-slate-950 transition hover:bg-amber-200">Discuss your growth goals</a>
+                <a href="#services" className="inline-flex items-center justify-center rounded-full border border-white/12 bg-white/5 px-6 py-3.5 font-semibold text-white transition hover:bg-white/10">Explore our services</a>
               </div>
-  
               <div className="grid gap-3 sm:grid-cols-3">
                 {stats.map((item) => (
                   <div key={item.value} className="glass-panel rounded-3xl p-4">
@@ -251,96 +218,65 @@ export default function Home() {
                 ))}
               </div>
             </div>
-  
+
             <div className="relative">
               <div className="glass-panel glow-border relative overflow-hidden rounded-[2.5rem] p-5 sm:p-6">
                 <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-amber-300/60 to-transparent" />
                 <div className="grid gap-4 sm:grid-cols-[1.2fr_0.8fr]">
                   <div className="rounded-[2rem] border border-white/10 bg-slate-900/70 p-5">
-                    <p className="text-sm uppercase tracking-[0.3em] text-slate-400">What we do</p>
-                    <h2 className="mt-3 text-display text-3xl font-semibold text-white">
-                      Replace scattered tools with a streamlined operating system.
-                    </h2>
-                    <p className="mt-4 text-sm leading-7 text-slate-300">
-                      We design the full cycle: lead capture, qualification, scheduling, task handoffs, onboarding, invoicing, retention, and reporting. The result is less burn, fewer mistakes, and a more premium client experience.
-                    </p>
+                    <p className="text-sm uppercase tracking-[0.3em] text-slate-400">Your growth partner</p>
+                    <h2 className="mt-3 text-display text-3xl font-semibold text-white">From market questions to meaningful conversations.</h2>
+                    <p className="mt-4 text-sm leading-7 text-slate-300">We bring research, prospecting, partner discovery, and sales follow-through together around your business goals.</p>
                   </div>
-  
                   <div className="grid gap-4">
                     <div className="rounded-[1.75rem] border border-cyan-300/15 bg-cyan-300/8 p-4">
-                      <p className="text-xs uppercase tracking-[0.28em] text-cyan-100/70">Revenue saved</p>
-                      <p className="mt-3 text-display text-3xl font-semibold text-white">30%+</p>
-                      <p className="mt-2 text-sm text-slate-300">Through stack consolidation and better follow-up flows.</p>
+                      <p className="text-xs uppercase tracking-[0.28em] text-cyan-100/70">Explore</p>
+                      <p className="mt-3 text-display text-2xl font-semibold text-white">Markets</p>
+                      <p className="mt-2 text-sm text-slate-300">Research customers, competitors, and routes to market.</p>
                     </div>
                     <div className="rounded-[1.75rem] border border-amber-300/15 bg-amber-300/8 p-4">
-                      <p className="text-xs uppercase tracking-[0.28em] text-amber-100/80">Client response</p>
-                      <p className="mt-3 text-display text-3xl font-semibold text-white">5 min</p>
-                      <p className="mt-2 text-sm text-slate-300">Automated booking and reminders keep momentum high.</p>
+                      <p className="text-xs uppercase tracking-[0.28em] text-amber-100/80">Connect</p>
+                      <p className="mt-3 text-display text-2xl font-semibold text-white">People</p>
+                      <p className="mt-2 text-sm text-slate-300">Find prospects and partners aligned with your goals.</p>
                     </div>
                   </div>
                 </div>
-  
                 <div className="mt-4 grid gap-3 sm:grid-cols-3">
-                  {[
-                    "Lead capture",
-                    "Client onboarding",
-                    "Retention and reporting",
-                  ].map((item) => (
-                    <div key={item} className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-slate-200">
-                      {item}
-                    </div>
+                  {["Market research", "Lead generation", "Partner discovery"].map((item) => (
+                    <div key={item} className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-slate-200">{item}</div>
                   ))}
                 </div>
               </div>
-  
               <div className="absolute -bottom-6 right-6 hidden w-56 rounded-[2rem] border border-white/10 bg-slate-950/95 p-4 shadow-2xl shadow-black/40 lg:block">
-                <p className="text-xs uppercase tracking-[0.28em] text-slate-400">Automation stack</p>
+                <p className="text-xs uppercase tracking-[0.28em] text-slate-400">A focused process</p>
                 <div className="mt-3 space-y-3 text-sm text-slate-200">
-                  <div className="flex items-center justify-between rounded-xl bg-white/5 px-3 py-2">
-                    <span>Forms → CRM</span>
-                    <span className="text-emerald-300">live</span>
-                  </div>
-                  <div className="flex items-center justify-between rounded-xl bg-white/5 px-3 py-2">
-                    <span>Booking → reminders</span>
-                    <span className="text-emerald-300">live</span>
-                  </div>
-                  <div className="flex items-center justify-between rounded-xl bg-white/5 px-3 py-2">
-                    <span>Invoice → follow-up</span>
-                    <span className="text-emerald-300">live</span>
-                  </div>
+                  {["Research → prioritize", "Identify → qualify", "Connect → follow up"].map((item) => (
+                    <div key={item} className="rounded-xl bg-white/5 px-3 py-2">{item}</div>
+                  ))}
                 </div>
               </div>
             </div>
           </div>
         </section>
-  
+
         <section id="about" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="grid gap-6 lg:grid-cols-[0.85fr_1.15fr] lg:items-end">
             <div>
-              <p className="text-sm uppercase tracking-[0.35em] text-cyan-200/70">About us</p>
-              <h2 className="mt-3 text-display text-4xl font-semibold text-white sm:text-5xl">
-                Built for businesses that want clean systems, not more software.
-              </h2>
+              <p className="text-sm uppercase tracking-[0.35em] text-cyan-200/70">About PaxonFlow</p>
+              <h2 className="mt-3 text-display text-4xl font-semibold text-white sm:text-5xl">A practical partner for finding your next opportunity.</h2>
             </div>
-            <p className="text-lg leading-8 text-slate-300">
-              We help insurance agencies and SMBs remove friction from the full lifecycle of the business. Instead of paying for a thousand disconnected tools, we design one workflow layer that protects your time, your margin, and your customer experience.
-            </p>
+            <p className="text-lg leading-8 text-slate-300">We support companies that want to reach new customers, understand a market, or build valuable commercial relationships. We combine research and hands-on business development, with clear priorities and useful next steps—not a one-size-fits-all growth promise.</p>
           </div>
         </section>
-  
+
         <section id="services" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
             <div>
               <p className="text-sm uppercase tracking-[0.35em] text-amber-200/70">Services</p>
-              <h2 className="mt-3 text-display text-4xl font-semibold text-white sm:text-5xl">
-                What we can build for you
-              </h2>
+              <h2 className="mt-3 text-display text-4xl font-semibold text-white sm:text-5xl">Build a clearer route to growth</h2>
             </div>
-            <p className="max-w-2xl text-slate-300">
-              Each service is designed to create a measurable operational win, not just a prettier workflow diagram.
-            </p>
+            <p className="max-w-2xl text-slate-300">Choose a focused research project or ongoing commercial support, shaped around your market and objectives.</p>
           </div>
-  
           <div className="mt-8 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
             {services.map((service) => (
               <article key={service.title} className="glass-panel hover-lift rounded-[1.75rem] p-6">
@@ -350,61 +286,41 @@ export default function Home() {
             ))}
           </div>
         </section>
-  
+
         <section id="packages" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
             <div>
               <p className="text-sm uppercase tracking-[0.35em] text-cyan-200/70">Packages</p>
-              <h2 className="mt-3 text-display text-4xl font-semibold text-white sm:text-5xl">
-                Strong offers for the US and UK market
-              </h2>
+              <h2 className="mt-3 text-display text-4xl font-semibold text-white sm:text-5xl">Flexible ways to work together</h2>
             </div>
-            <p className="max-w-2xl text-slate-300">
-              These tiers are built to make it easy for your businesses to make it fast, then expand your operations when the automation starts paying back and getting good ROI.
-            </p>
+            <p className="max-w-2xl text-slate-300">Indicative starting packages for focused projects. We can confirm the scope, deliverables, and currency before work begins.</p>
           </div>
-  
-          <div className="mt-8 grid gap-4 lg:grid-cols-3">
+          <div className="mt-8 grid gap-4 lg:grid-cols-4">
             {packages.map((pkg) => (
-              <article
-                key={pkg.name}
-                className={`glass-panel hover-lift rounded-[2rem] p-6 ${pkg.featured ? "border-amber-300/30 bg-white/7" : ""}`}
-              >
+              <article key={pkg.name} className={`glass-panel hover-lift rounded-[2rem] p-6 ${pkg.featured ? "border-amber-300/30 bg-white/7" : ""}`}>
                 <div className="flex items-start justify-between gap-3">
                   <div>
                     <h3 className="text-display text-2xl font-semibold text-white">{pkg.name}</h3>
                     <p className="mt-2 text-sm text-slate-400">{pkg.description}</p>
                   </div>
-                  {pkg.featured ? (
-                    <span className="rounded-full bg-amber-300 px-3 py-1 text-xs font-semibold text-slate-950">
-                      Most popular
-                    </span>
-                  ) : null}
+                  {pkg.featured ? <span className="rounded-full bg-amber-300 px-3 py-1 text-xs font-semibold text-slate-950">Featured</span> : null}
                 </div>
-  
                 <p className="mt-6 text-3xl font-semibold text-amber-300">{pkg.price}</p>
-  
                 <ul className="mt-6 space-y-3 text-sm text-slate-200">
                   {pkg.items.map((item) => (
-                    <li key={item} className="flex items-center gap-3">
-                      <span className="h-2 w-2 rounded-full bg-emerald-300" />
-                      {item}
-                    </li>
+                    <li key={item} className="flex items-start gap-3"><span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-emerald-300" />{item}</li>
                   ))}
                 </ul>
               </article>
             ))}
           </div>
         </section>
-  
+
         <section id="promotions" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div>
-            <p className="text-sm uppercase tracking-[0.35em] text-amber-200/70">Promotions</p>
-            <h2 className="mt-3 text-display text-4xl font-semibold text-white sm:text-5xl">
-              Offers that help your business with no hidden extra fees
-            </h2>
+            <p className="text-sm uppercase tracking-[0.35em] text-amber-200/70">Ways to get started</p>
+            <h2 className="mt-3 text-display text-4xl font-semibold text-white sm:text-5xl">Start with the question you need answered</h2>
           </div>
-  
           <div className="mt-8 grid gap-4 lg:grid-cols-3">
             {promotions.map((item) => (
               <article key={item.title} className="glass-panel rounded-[1.75rem] p-6">
@@ -414,119 +330,89 @@ export default function Home() {
             ))}
           </div>
           <div className="mx-auto max-w-7xl px-4 py-10 text-center sm:px-6 lg:px-8">
-            <a href="#contact" className="inline-flex items-center justify-center rounded-full bg-amber-300 px-6 py-3 text-base font-semibold text-slate-950 hover:bg-amber-400">
-              Let's discuss
-            </a>
+            <a href="#contact" className="inline-flex items-center justify-center rounded-full bg-amber-300 px-6 py-3 text-base font-semibold text-slate-950 hover:bg-amber-400">Tell us what you need</a>
           </div>
         </section>
-  
+
         <section id="portfolio" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
             <div>
               <p className="text-sm uppercase tracking-[0.35em] text-cyan-200/70">Portfolio</p>
-              <h2 className="mt-3 text-display text-4xl font-semibold text-white sm:text-5xl">
-                Selected work and outcomes
-              </h2>
+              <h2 className="mt-3 text-display text-4xl font-semibold text-white sm:text-5xl">Examples of where we can help</h2>
             </div>
+            <p className="max-w-2xl text-sm leading-7 text-slate-400">Illustrative engagement areas, not guaranteed results or named client case studies.</p>
           </div>
-  
           <div className="mt-8 grid gap-4 lg:grid-cols-3">
             {caseStudies.map((study, index) => (
               <article key={study.title} className="glass-panel hover-lift rounded-[1.75rem] p-6">
                 <p className="text-sm uppercase tracking-[0.3em] text-slate-400">0{index + 1}</p>
                 <h3 className="mt-4 text-display text-2xl font-semibold text-white">{study.title}</h3>
                 <p className="mt-3 text-sm leading-7 text-slate-300">{study.summary}</p>
-                <div className="mt-6 inline-flex rounded-full border border-emerald-300/20 bg-emerald-300/8 px-4 py-2 text-sm font-semibold text-emerald-200">
-                  {study.metric}
-                </div>
+                <div className="mt-6 inline-flex rounded-full border border-emerald-300/20 bg-emerald-300/8 px-4 py-2 text-sm font-semibold text-emerald-200">{study.metric}</div>
               </article>
             ))}
           </div>
         </section>
-  
+
         <section id="testimonials" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="mb-8">
-            <h2 className="mt-3 text-display text-4xl font-semibold  text-amber-200/70 sm:text-5xl">
-              Client stories
-            </h2>
+            <p className="text-sm uppercase tracking-[0.35em] text-amber-200/70">Our approach</p>
+            <h2 className="mt-3 text-display text-4xl font-semibold text-white sm:text-5xl">How we work with you</h2>
           </div>
-  
           <TestimonialCarousel />
         </section>
-  
+
         <section id="brands" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="glass-panel rounded-[2rem] p-6 sm:p-8">
-            <p className="text-sm uppercase tracking-[0.35em] text-cyan-200/70">Trusted tools and platforms</p>
+            <p className="text-sm uppercase tracking-[0.35em] text-cyan-200/70">Tools we can work with</p>
             <div className="mt-6 grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-6">
-              {brands.map((brand) => (
-                <div key={brand} className="rounded-2xl border border-white/10 bg-white/5 px-4 py-4 text-center text-sm font-medium text-slate-200">
-                  {brand}
-                </div>
+              {platforms.map((platform) => (
+                <div key={platform} className="rounded-2xl border border-white/10 bg-white/5 px-4 py-4 text-center text-sm font-medium text-slate-200">{platform}</div>
               ))}
             </div>
           </div>
         </section>
-  
+
         <section id="schedule" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
             <div>
-              <p className="text-sm uppercase tracking-[0.35em] text-amber-200/70">
-                Schedule
-              </p>
-              <h2 className="mt-3 text-display text-4xl font-semibold text-white sm:text-5xl">
-                Book a consultation
-              </h2>
-              <p className="mt-4 max-w-xl text-lg leading-8 text-slate-300">
-                The booking area is designed for a public scheduling link, so visitors
-                can move straight from interest to a consultation without friction.
-              </p>
+              <p className="text-sm uppercase tracking-[0.35em] text-amber-200/70">Schedule</p>
+              <h2 className="mt-3 text-display text-4xl font-semibold text-white sm:text-5xl">Talk through your growth goals</h2>
+              <p className="mt-4 max-w-xl text-lg leading-8 text-slate-300">Book a short introductory conversation to share your target market, commercial priorities, and the kind of research or representation you are looking for.</p>
             </div>
-  
             <ZohoCalendar />
           </div>
         </section>
-  
+
         <section id="contact" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="grid gap-8 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
             <div>
               <p className="text-sm uppercase tracking-[0.35em] text-cyan-200/70">Contact</p>
-              <h2 className="mt-3 text-display text-4xl font-semibold text-white sm:text-5xl">
-                Tell us what’s slowing your business down
-              </h2>
-              <p className="mt-4 max-w-xl text-lg leading-8 text-slate-300">
-                Use the form to share your goals, current tools, and biggest pain points. We’ll reply with a clear next step and a path to a cleaner workflow.
-              </p>
-  
+              <h2 className="mt-3 text-display text-4xl font-semibold text-white sm:text-5xl">Tell us where you want to grow</h2>
+              <p className="mt-4 max-w-xl text-lg leading-8 text-slate-300">Share your target geography, ideal customers or partners, and the questions you need answered. We will reply with a clear next step.</p>
               <div className="mt-6 space-y-3 text-slate-300">
-                <div className="rounded-2xl text-lg border border-white/10 bg-white/5 px-4 py-3">contact@paxonflow.dev</div>
-                <div className="rounded-2xl text-lg border border-white/10 bg-white/5 px-4 py-3">Response time: within 1 business day</div>
+                <a href="mailto:contact@paxonflow.dev" className="block rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-lg hover:text-white">contact@paxonflow.dev</a>
+                <div className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-lg">Response time: within 1 business day</div>
               </div>
             </div>
-  
             <ContactForm />
           </div>
         </section>
-  
+
         <footer className="border-t border-white/8 bg-slate-950/60">
           <div className="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-8 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">
             <div>
-              <Image src={Logo} alt="Paxonflow Logo" className="h-10 w-10 float-left rounded-2xl ring-1 ring-amber-300/25 mr-8" />
-              <p className="text-display text-xl font-semibold text-white">PAXONFLOW</p><br />
-              <p className="mt-2 text-sm text-slate-400">
-                Workflow automation for insurance agencies and small businesses.
-              </p>
+              <Image src={Logo} alt="PaxonFlow logo" className="float-left mr-8 h-10 w-10 rounded-2xl ring-1 ring-amber-300/25" />
+              <p className="text-display text-xl font-semibold text-white">PAXONFLOW</p>
+              <p className="mt-2 text-sm text-slate-400">International sales, lead generation, partner research, and market insight.</p>
             </div>
             <div className="flex flex-wrap gap-3 text-sm text-slate-300">
               {navItems.slice(0, 5).map((item) => (
-                <a key={item.label} href={item.href} className="rounded-full px-3 py-2 transition hover:bg-white/8 hover:text-white">
-                  {item.label}
-                </a>
+                <a key={item.label} href={item.href} className="rounded-full px-3 py-2 transition hover:bg-white/8 hover:text-white">{item.label}</a>
               ))}
             </div>
           </div>
-          <div className="border-t border-white/8 py-4 text-center text-xs text-slate-500">
-            © {new Date().getFullYear()} PaxonFlow. All rights reserved.
-          </div>
+          <div className="border-t border-white/8 py-4 text-center text-xs text-slate-500">© {new Date().getFullYear()} PaxonFlow. All rights reserved.</div>
         </footer>
       </main>
     </>
